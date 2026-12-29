@@ -36,9 +36,7 @@
 
 </div>
 
-<p align="center">
-  <img width="100%" src="assets/whoami-dossier.svg" alt="Dossier operativo de Jason Caballero (@whoamijason)" />
-</p>
+
 
 Soy **Jason Caballero** (`@whoamijason`), estudiante de **Ingeniería en Sistemas y Redes Informáticas** en Usulután, El Salvador, con experiencia real en producción operando **servidores Linux y Windows, virtualización con Proxmox VE, redes Cisco IOS, bases de datos relacionales y ciberseguridad ofensiva y defensiva**.
 
@@ -50,19 +48,7 @@ No me quedo en la teoría ni en una sola capa: me interesa cómo fluye un paquet
 
 ---
 
-<div align="center">
 
-## Arquitectura operativa
-
-</div>
-
-<p align="center">
-  <img width="100%" src="assets/stack-architecture.svg" alt="Mapa de 5 capas técnicas: de la señal física al perímetro ofensivo" />
-</p>
-
-<br/>
-
----
 
 <div align="center">
 
