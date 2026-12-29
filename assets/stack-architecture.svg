@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 426" width="880" height="426" role="img" aria-label="Arquitectura operativa en 5 capas de Jason Caballero">
+  <title>Arquitectura Operativa en 5 Capas — Jason Caballero</title>
+  <defs>
+    <clipPath id="stack-clip">
+      <rect x="1" y="1" width="878" height="424" rx="10"/>
+    </clipPath>
+    <pattern id="dot-blueprint" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#23232B"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .bus-flow {
+      animation: flowUp 3.2s linear infinite;
+    }
+    .node-pulse {
+      animation: nodeGlow 2.8s ease-in-out infinite;
+    }
+    @keyframes flowUp {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 56; }
+    }
+    @keyframes nodeGlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bus-flow, .node-pulse {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Base Obsidian -->
+  <rect x="1" y="1" width="878" height="424" rx="10" fill="#0B0B0D"/>
+
+  <g clip-path="url(#stack-clip)">
+    <!-- Retícula técnica de fondo -->
+    <rect x="1" y="47" width="878" height="378" fill="url(#dot-blueprint)" opacity="0.65"/>
+
+    <!-- Cabecera del plano -->
+    <rect x="1" y="1" width="878" height="46" fill="#141417"/>
+    <line x1="1" y1="47" x2="879" y2="47" stroke="#2A2A30" stroke-width="1"/>
+
+    <polygon points="22,24 26,20 30,24 26,28" fill="#C83228"/>
+    <text x="38" y="28" class="mono" font-size="11.5" font-weight="600" fill="#E06B62" letter-spacing="1.4">ARQUITECTURA OPERATIVA // 5 CAPAS</text>
+    <text x="856" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#8A857E" letter-spacing="0.8">DE LA SEÑAL FÍSICA AL PERÍMETRO OFENSIVO</text>
+
+    <!-- Bus vertical de telemetría (conecta L1 -> L5) -->
+    <line x1="40" y1="95" x2="40" y2="375" stroke="#2A2A30" stroke-width="2"/>
+    <line x1="40" y1="95" x2="40" y2="375" stroke="#C83228" stroke-width="2" stroke-dasharray="16 40" class="bus-flow"/>
+
+    <!-- Líneas ortogonales hacia cada placa -->
+    <g stroke="#2A2A30" stroke-width="1.2">
+      <line x1="46" y1="95" x2="72" y2="95"/>
+      <line x1="46" y1="165" x2="72" y2="165"/>
+      <line x1="46" y1="235" x2="72" y2="235"/>
+      <line x1="46" y1="305" x2="72" y2="305"/>
+      <line x1="46" y1="375" x2="72" y2="375"/>
+    </g>
+
+    <!-- Nodos en el eje vertical -->
+    <circle cx="40" cy="95" r="5.5" fill="#0B0B0D" stroke="#C83228" stroke-width="1.8"/>
+    <circle cx="40" cy="95" r="2.2" fill="#E06B62" class="node-pulse"/>
+
+    <circle cx="40" cy="165" r="5.5" fill="#0B0B0D" stroke="#B33229" stroke-width="1.6"/>
+    <circle cx="40" cy="165" r="2" fill="#C83228"/>
+
+    <circle cx="40" cy="235" r="5.5" fill="#0B0B0D" stroke="#99322A" stroke-width="1.6"/>
+    <circle cx="40" cy="235" r="2" fill="#B33229"/>
+
+    <circle cx="40" cy="305" r="5.5" fill="#0B0B0D" stroke="#7F302A" stroke-width="1.6"/>
+    <circle cx="40" cy="305" r="2" fill="#99322A"/>
+
+    <circle cx="40" cy="375" r="5.5" fill="#0B0B0D" stroke="#662E2B" stroke-width="1.6"/>
+    <circle cx="40" cy="375" r="2" fill="#7F302A"/>
+
+    <!-- CAPA 5: Seguridad Ofensiva y Defensiva -->
+    <g transform="translate(72, 66)">
+      <rect x="0" y="0" width="784" height="58" rx="6" fill="#141417" stroke="#3D2627" stroke-width="1"/>
+      <rect x="0" y="9" width="3.5" height="40" rx="1.5" fill="#C83228"/>
+      <text x="18" y="25" class="mono" font-size="11.5" font-weight="700" fill="#E06B62">L5</text>
+      <text x="46" y="25" class="sans" font-size="14" font-weight="600" fill="#F3EFEA">Ciberseguridad Ofensiva y Defensiva</text>
+      <rect x="596" y="10" width="172" height="21" rx="4" fill="#211011" stroke="#5A201D" stroke-width="1"/>
+      <text x="682" y="23.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#E06B62" letter-spacing="0.5">RED TEAM · SOC TIER 1</text>
+      <text x="46" y="45" class="mono" font-size="11.2" fill="#A6A29B">Pentesting ético · OSINT · Wi-Fi 802.11 · Hardening · UFW · Criptografía (Argon2id / XChaCha20)</text>
+    </g>
+
+    <!-- CAPA 4: Tooling Propio y Software -->
+    <g transform="translate(72, 136)">
+      <rect x="0" y="0" width="784" height="58" rx="6" fill="#141417" stroke="#2A2A30" stroke-width="1"/>
+      <rect x="0" y="9" width="3.5" height="40" rx="1.5" fill="#B33229"/>
+      <text x="18" y="25" class="mono" font-size="11.5" font-weight="700" fill="#E06B62">L4</text>
+      <text x="46" y="25" class="sans" font-size="14" font-weight="600" fill="#F3EFEA">Tooling Propio y Desarrollo de Sistemas</text>
+      <rect x="596" y="10" width="172" height="21" rx="4" fill="#1C1C21" stroke="#2F2F37" stroke-width="1"/>
+      <text x="682" y="23.5" text-anchor="middle" class="mono" font-size="10" fill="#D4CFC7" letter-spacing="0.5">GO · RUST · PYTHON · C++</text>
+      <text x="46" y="45" class="mono" font-size="11.2" fill="#A6A29B">Binarios CLI / TUI · FastAPI · AsyncIO · Bash · C# / .NET · Visión artificial (OpenCV / MediaPipe)</text>
+    </g>
+
+    <!-- CAPA 3: Infraestructura, DevOps y Datos -->
+    <g transform="translate(72, 206)">
+      <rect x="0" y="0" width="784" height="58" rx="6" fill="#141417" stroke="#2A2A30" stroke-width="1"/>
+      <rect x="0" y="9" width="3.5" height="40" rx="1.5" fill="#99322A"/>
+      <text x="18" y="25" class="mono" font-size="11.5" font-weight="700" fill="#E06B62">L3</text>
+      <text x="46" y="25" class="sans" font-size="14" font-weight="600" fill="#F3EFEA">Infraestructura, DevOps y Datos en Producción</text>
+      <rect x="596" y="10" width="172" height="21" rx="4" fill="#1C1C21" stroke="#2F2F37" stroke-width="1"/>
+      <text x="682" y="23.5" text-anchor="middle" class="mono" font-size="10" fill="#D4CFC7" letter-spacing="0.5">PROXMOX VE · POSTGRESQL</text>
+      <text x="46" y="45" class="mono" font-size="11.2" fill="#A6A29B">KVM &amp; LXC · ZFS &amp; vzdump · Docker · Cloudflare Tunnels (zero-exposure) · MariaDB · SQL Server</text>
+    </g>
+
+    <!-- CAPA 2: Redes y Telecomunicaciones -->
+    <g transform="translate(72, 276)">
+      <rect x="0" y="0" width="784" height="58" rx="6" fill="#141417" stroke="#2A2A30" stroke-width="1"/>
+      <rect x="0" y="9" width="3.5" height="40" rx="1.5" fill="#7F302A"/>
+      <text x="18" y="25" class="mono" font-size="11.5" font-weight="700" fill="#E06B62">L2</text>
+      <text x="46" y="25" class="sans" font-size="14" font-weight="600" fill="#F3EFEA">Redes y Telecomunicaciones</text>
+      <rect x="596" y="10" width="172" height="21" rx="4" fill="#1C1C21" stroke="#2F2F37" stroke-width="1"/>
+      <text x="682" y="23.5" text-anchor="middle" class="mono" font-size="10" fill="#D4CFC7" letter-spacing="0.5">CISCO IOS · MESH VPN</text>
+      <text x="46" y="45" class="mono" font-size="11.2" fill="#A6A29B">VLANs 802.1Q · Inter-VLAN · OSPF · STP · Subnetting VLSM / IPv6 · Tailscale &amp; Headscale · Wireshark</text>
+    </g>
+
+    <!-- CAPA 1: Hardware, Embebidos y Campo -->
+    <g transform="translate(72, 346)">
+      <rect x="0" y="0" width="784" height="58" rx="6" fill="#141417" stroke="#2A2A30" stroke-width="1"/>
+      <rect x="0" y="9" width="3.5" height="40" rx="1.5" fill="#662E2B"/>
+      <text x="18" y="25" class="mono" font-size="11.5" font-weight="700" fill="#E06B62">L1</text>
+      <text x="46" y="25" class="sans" font-size="14" font-weight="600" fill="#F3EFEA">Hardware, Embebidos y Operación en Campo</text>
+      <rect x="596" y="10" width="172" height="21" rx="4" fill="#1C1C21" stroke="#2F2F37" stroke-width="1"/>
+      <text x="682" y="23.5" text-anchor="middle" class="mono" font-size="10" fill="#D4CFC7" letter-spacing="0.5">ESP32 · RASPBERRY PI</text>
+      <text x="46" y="45" class="mono" font-size="11.2" fill="#A6A29B">RPi Zero 2W · BadUSB / USB HID · Radiofrecuencia (RF) · SPI / I2C / UART · RFID · Diagnóstico físico</text>
+    </g>
+  </g>
+
+  <!-- Borde exterior nítido -->
+  <rect x="1" y="1" width="878" height="424" rx="10" fill="none" stroke="#2A2A30" stroke-width="1.2"/>
+</svg>
