@@ -32,19 +32,14 @@
 
 <div align="center">
 
-## whoami
+### whoami
 
 </div>
 
 
+Systems and Network Engineering student in Usulután, El Salvador, with hands-on production experience operating **Linux/Windows servers, Proxmox VE virtualization, Cisco IOS networks, relational databases, and offensive & defensive cybersecurity**.
 
-I'm **Jason Caballero** (`@whoamijason`), a **Systems and Network Engineering** student in Usulután, El Salvador, with real-world production experience operating **Linux and Windows servers, Proxmox VE virtualization, Cisco IOS networks, relational databases, and offensive & defensive cybersecurity**.
-
-I don't stop at theory or a single layer: I care about how a packet travels from silicon and the switch all the way to a container in production, and where that path can break. That's why I combine **zero-exposure infrastructure hardening and deployment** (Proxmox VE, Cloudflare Tunnels, UFW, PostgreSQL) with a **Red Team / OSINT / SOC** mindset, building my own tools in **Go, Rust, Python, and C++** — from offensive suites and 100% offline cryptographic vaults to TUI interfaces for mesh networks and portable terminals on Raspberry Pi and ESP32.
-
-> *"The most elegant solutions are born when you combine attack and defense."* — **Jason Caballero** (`@whoamijason`)
-
-<br/>
+I focus on how traffic moves from hardware and the switch all the way to a container in production—and where that path can break. That spans zero-exposure infrastructure hardening (**Proxmox VE, Cloudflare Tunnels, UFW, PostgreSQL**), **Red Team / OSINT / SOC** workflows, and custom tooling in **Go, Rust, Python, and C++** for mesh networks, offline cryptography, and portable Raspberry Pi / ESP32 devices.
 
 ---
 
@@ -172,13 +167,11 @@ I don't stop at theory or a single layer: I care about how a packet travels from
 
 <div align="center">
 
+
 ## GitHub Activity & Metrics
 
 </div>
 
-<p align="center">
-  <img width="52%" src="https://streak-stats.demolab.com?user=whoamijason&locale=en&background=0B0B0D&border=2A2A30&stroke=2A2A30&ring=C83228&fire=E06B62&currStreakNum=F3EFEA&sideNums=F3EFEA&currStreakLabel=E06B62&sideLabels=A6A29B&dates=75716B&border_radius=10" alt="GitHub contribution streak" />
-</p>
 
 <p align="center">
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=whoamijason&bg_color=0B0B0D&color=A6A29B&line=C83228&point=F3EFEA&area=true&area_color=C83228&title_color=F3EFEA&border_color=2A2A30&radius=10&custom_title=Contribution%20Activity%20(%40whoamijason)" alt="Contribution activity graph" />
